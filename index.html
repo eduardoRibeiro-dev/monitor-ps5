@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Monitor PS5</title>
+<meta name="description" content="Acompanhe o preço do PS5 no Brasil e saiba quando comprar.">
+<meta name="theme-color" content="#0a2a66">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="PS5 Preço">
+<meta name="claude:search" content="App de bolso para acompanhar o preço do PlayStation 5 no Brasil. Mostra o preço mais recente de cada modelo, a faixa de decisão (comprar, bom preço, esperar, caro), um gráfico do histórico com as zonas de preço e a tabela de ofertas. O dono pode ajustar os preços-alvo, e um agente diário atualiza os dados. Parece um rastreador de preço ou um app de alerta de ofertas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday money tool, calm and exact, read on a phone
+   IDEA a shelf price tag watched over time: one big price, a verdict stamp, the zones it must fall into
+   PICTURE big current price with a zone meter, then a history chart with coloured price zones and the target line
+   COLOUR deep console-blue top band, white/near-black body, green buy, amber good, orange wait, red expensive
+   TYPE Archivo 800 for price and titles + Inter for text
+   LAYOUT phone: header, model switch, price card, meter, chart, targets, table; laptop: price card and chart side by side */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c0f16);--ink:light-dark(#111827,#e8ecf4);--mut:light-dark(#5b6476,#9aa3b5);--line:light-dark(#e3e7ef,#232a38);--card:light-dark(#f7f8fb,#141925);--top:#0a2a66;--top2:#0f3c8f;--acc:#3b82f6;--g:#16a34a;--y:#d4a106;--o:#ea7a17;--r:#dc2626}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:Archivo,Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+.top{background:linear-gradient(160deg,var(--top),var(--top2));color:#fff;padding:calc(18px + env(safe-area-inset-top,0px)) max(16px,4vw,env(safe-area-inset-right,0px)) 22px max(16px,4vw,env(safe-area-inset-left,0px))}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:1180px;margin:0 auto}
+h1{font-size:clamp(26px,5vw,38px);font-weight:800}
+.sub{color:#c7d6f5;font-size:14px;margin-top:4px}
+button,.seg button{font:600 15px Inter,sans-serif;min-height:44px;border-radius:12px;cursor:pointer}
+.ref{background:#fff;color:var(--top);border:0;padding:0 16px}
+.ref:focus-visible,.seg button:focus-visible,input:focus-visible,.save:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.seg{display:flex;gap:6px;background:rgba(255,255,255,.12);padding:5px;border-radius:14px;max-width:1180px;margin:16px auto 0}
+.seg button{flex:1;background:transparent;color:#dbe6ff;border:0;padding:0 8px}
+.seg button[aria-pressed=true]{background:#fff;color:var(--top)}
+main{max-width:1180px;margin:0 auto;padding:18px max(16px,4vw) 40px}
+.grid{display:grid;gap:18px}
+@media(min-width:900px){.grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.tag{position:relative}
+.verdict{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;padding:6px 12px;border-radius:999px;color:#fff}
+.big{font-size:clamp(48px,13vw,72px);font-weight:800;margin:14px 0 4px;white-space:nowrap}
+.where{color:var(--mut);font-size:15px}
+.gap{margin-top:12px;font-size:16px}
+.meter{position:relative;margin:26px 0 34px}
+.track{display:flex;height:14px;border-radius:7px;overflow:hidden}
+.track i{display:block;height:100%}
+.pin{position:absolute;top:-8px;width:4px;height:30px;background:var(--ink);border-radius:2px;transform:translateX(-2px)}
+.pin b{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);font-size:13px;white-space:nowrap;background:var(--ink);color:var(--bg);padding:2px 7px;border-radius:6px}
+.tick{position:absolute;top:20px;font-size:13px;color:var(--mut);transform:translateX(-50%);white-space:nowrap}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin-top:6px}
+.facts div{border-top:1px solid var(--line);padding-top:8px}
+.facts span{display:block;color:var(--mut);font-size:13px}
+.facts strong{font-size:18px;white-space:nowrap}
+h2{font-size:22px;font-weight:800;margin-bottom:4px}
+.note{color:var(--mut);font-size:14px;margin:0 0 10px}
+.fig{position:relative;min-height:320px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px Inter,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:4px}
+.rng{display:flex;gap:6px;margin-bottom:8px}
+.rng button{background:transparent;border:1px solid var(--line);color:var(--ink);padding:0 12px;min-height:36px;font-size:14px}
+.rng button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sec{margin-top:18px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:12px;align-items:end}
+label{font-size:14px;color:var(--mut);display:block}
+label i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+input{width:100%;font:600 16px Inter,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin-top:4px;min-height:44px}
+.save{background:var(--acc);color:#fff;border:0;padding:0 18px}
+.msg{font-size:14px;color:var(--mut);margin-top:8px;min-height:1.5em}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:600;color:var(--mut);font-size:13px;border-bottom:1px solid var(--line);padding:8px 6px}
+td{border-bottom:1px solid var(--line);padding:9px 6px;vertical-align:top}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.obs{color:var(--mut);font-size:13px}
+a{color:var(--acc)}
+.how{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(15em,1fr))}
+.how p{margin:0}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mut);text-align:left}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.pin{transition:left .5s ease}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <div><h1>Monitor PS5</h1><div class="sub" id="sub">Carregando os dados do agente…</div></div>
+    <button class="ref" id="ref" type="button">Atualizar</button>
+  </div>
+  <div class="seg" id="seg" role="group" aria-label="Modelo">
+    <button type="button" data-m="digital" aria-pressed="true">Digital</button>
+    <button type="button" data-m="disco" aria-pressed="false">Com disco</button>
+    <button type="button" data-m="pro" aria-pressed="false">Pro</button>
+  </div>
+</header>
+<main>
+  <div class="grid">
+    <section class="card tag" aria-live="polite">
+      <span class="verdict" id="verdict">…</span>
+      <div class="big" id="price">R$ —</div>
+      <div class="where" id="where"></div>
+      <div class="meter" id="meter"></div>
+      <div class="gap" id="gap"></div>
+      <div class="facts" id="facts"></div>
+    </section>
+    <section class="card">
+      <h2 id="ctitle">Histórico de preço</h2>
+      <p class="note">Menor preço no Pix por registro. As faixas coloridas são os seus alvos.</p>
+      <div class="rng" id="rng"><button type="button" data-r="reajuste" aria-pressed="true">Desde o reajuste</button><button type="button" data-r="tudo" aria-pressed="false">Tudo</button></div>
+      <div class="fig"><svg id="chart" role="img" aria-label="Gráfico do histórico de preço"></svg></div>
+    </section>
+  </div>
+
+  <section class="card sec">
+    <h2>Seus preços-alvo</h2>
+    <p class="note">Preço no Pix. O agente te avisa quando um modelo chega no alvo de compra.</p>
+    <div class="facts" id="alvosv"></div>
+    <p class="msg"><a href="https://claude.ai/artifact/4aRW6HY7UphYBg4xijNdtm" target="_blank" rel="noopener">Mudar os alvos</a>: abre o painel no Claude. O app mostra os valores novos depois da próxima verificação do agente.</p>
+  </section>
+
+  <section class="card sec">
+    <h2>Alertas no celular</h2>
+    <p class="note">Instale o app gratuito ntfy e assine o seu canal secreto (o nome que o Claude te passou). Ele toca uma notificação quando o preço bater o alvo.</p>
+    <form id="ntfy">
+      <div><label for="topic">Seu canal do ntfy</label><input id="topic" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="ps5-…"></div>
+      <button class="save" type="submit">Abrir o canal</button>
+    </form>
+    <p class="msg">Baixar o ntfy: <a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy" target="_blank" rel="noopener">Android</a> · <a href="https://apps.apple.com/app/ntfy/id1625396347" target="_blank" rel="noopener">iPhone</a></p>
+  </section>
+
+  <section class="card sec">
+    <h2>Registros</h2>
+    <div class="scroll"><table class="stack"><thead><tr><th>Data</th><th>Loja</th><th style="text-align:right">Pix</th><th style="text-align:right">Parcelado</th><th>Observação</th></tr></thead><tbody id="rows"></tbody></table></div>
+  </section>
+
+  <section class="card sec how">
+    <div><h2>Como os avisos chegam</h2><p class="note" style="margin-top:6px">O agente pesquisa as lojas confiáveis às 9h e às 19h e publica os preços aqui. Quando algum modelo cair até o seu alvo de compra, chega um push no ntfy com a loja e o link.</p></div>
+    <div><h2>Instalar</h2><p class="note" style="margin-top:6px">Android (Chrome): menu ⋮ → "Instalar app". iPhone (Safari): Compartilhar → "Adicionar à Tela de Início". O app funciona offline com os últimos preços baixados.</p></div>
+  </section>
+</main>
+<script>
+{
+const M={digital:"PS5 Slim Digital",disco:"PS5 Slim com disco",pro:"PS5 Pro"};
+const DEF={digital:{compre:3500,bom:3900,normal:4300},disco:{compre:4000,bom:4400,normal:4800},pro:{compre:6000,bom:6500,normal:7000}};
+const FALL=[
+{data:"2025-11-27",modelo:"digital",loja:"Magalu",pix:2299,obs:"Black Friday 2025, antes do reajuste",tipo:"oferta"},
+{data:"2025-11-27",modelo:"disco",loja:"Magalu",pix:2749,obs:"Black Friday 2025, antes do reajuste",tipo:"oferta"},
+{data:"2026-04-02",modelo:"digital",loja:"Sony (oficial)",pix:4599.9,parcelado:4599.9,obs:"Preço sugerido após o reajuste",tipo:"oficial"},
+{data:"2026-04-02",modelo:"disco",loja:"Sony (oficial)",pix:5099.9,parcelado:5099.9,obs:"Preço sugerido após o reajuste",tipo:"oficial"},
+{data:"2026-04-02",modelo:"pro",loja:"Sony (oficial)",pix:7499.9,parcelado:7499.9,obs:"Preço sugerido após o reajuste",tipo:"oficial"},
+{data:"2026-11-26",modelo:"digital",loja:"Mercado Livre",pix:3376,obs:"Black Friday 2026, oferta relâmpago",tipo:"oferta"},
+{data:"2026-11-27",modelo:"digital",loja:"Amazon",pix:4259,obs:"Black Friday 2026",tipo:"oferta"},
+{data:"2026-11-27",modelo:"disco",loja:"Magalu",pix:4875.08,parcelado:5299,obs:"Black Friday 2026",tipo:"oferta"},
+{data:"2026-11-30",modelo:"disco",loja:"KaBuM!",pix:4742.07,parcelado:5099,obs:"Com Astro's Playroom",tipo:"oferta"},
+{data:"2026-11-30",modelo:"pro",loja:"KaBuM!",pix:7899,parcelado:7899,obs:"2 TB, sem desconto no Pix",tipo:"oferta"},
+{data:"2026-12-04",modelo:"digital",loja:"Amazon",pix:4364.03,parcelado:4499,obs:"Kit Astro Bot + GT7",tipo:"oferta"},
+{data:"2026-12-05",modelo:"digital",loja:"Amazon",pix:4599,obs:"Kit Astro Bot + GT7, preço subiu",tipo:"oferta"}];
+let rows=FALL.slice(),alvos=JSON.parse(JSON.stringify(DEF)),st=null,cur="digital",range="reajuste",live=false;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const brl=v=>Number(v).toLocaleString("pt-BR",{style:"currency",currency:"BRL",maximumFractionDigits:Number(v)%1?2:0});
+const k=v=>"R$ "+(v/1000).toLocaleString("pt-BR",{maximumFractionDigits:1})+" mil";
+const pd=s=>{const[y,m,d]=String(s).slice(0,10).split("-").map(Number);return new Date(y,m-1,d)};
+const fd=s=>pd(s).toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit",year:"2-digit"});
+const REAJ=pd("2026-04-02");
+const zones=a=>[["compre","Compre agora","var(--g)"],["bom","Bom preço","var(--y)"],["normal","Espere","var(--o)"],["caro","Caro","var(--r)"]];
+function zone(p,a){if(p<=a.compre)return zones()[0];if(p<=a.bom)return zones()[1];if(p<=a.normal)return zones()[2];return zones()[3]}
+const mine=()=>rows.filter(r=>r.modelo===cur&&Number(r.pix)>0).sort((x,y)=>pd(x.data)-pd(y.data));
+function nextRun(){const n=new Date(),h=n.getHours();if(h<9)return"hoje às 9h";if(h<19)return"hoje às 19h";return"amanhã às 9h"}
+function header(){
+  let t=live?"Dados ao vivo do agente":"Mostrando a cópia salva na página";
+  if(st&&st.verificadoEm){const d=new Date(st.verificadoEm);if(!isNaN(d))t="Última verificação "+d.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"})+" às "+d.toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"})}
+  $("sub").textContent=t+" · próxima "+nextRun();
+}
+function hero(){
+  const a=alvos[cur]||DEF[cur],ps=mine(),offers=ps.filter(r=>r.tipo!=="oficial"),last=(offers.length?offers:ps).at(-1);
+  if(!last){$("price").textContent="R$ —";$("verdict").textContent="Sem dados";$("where").textContent="";$("meter").innerHTML="";$("gap").textContent="";$("facts").innerHTML="";return}
+  const p=Number(last.pix),z=zone(p,a);
+  const v=$("verdict");v.textContent=z[1];v.style.background=z[2];
+  $("price").textContent=brl(p);
+  const age=Math.round((new Date().setHours(0,0,0,0)-pd(last.data))/864e5);
+  $("where").textContent=M[cur]+" · "+last.loja+" · "+(age<=0?"hoje":age===1?"ontem":"visto há "+age+" dias")+(last.obs?" · "+last.obs:"");
+  const lo=Math.min(a.compre-700,p-200),hi=Math.max(a.normal+700,p+200),pc=x=>Math.max(0,Math.min(100,(x-lo)/(hi-lo)*100));
+  const cuts=[lo,a.compre,a.bom,a.normal,hi],cols=["var(--g)","var(--y)","var(--o)","var(--r)"];
+  $("meter").innerHTML='<div class="track">'+cols.map((c,i)=>'<i style="width:'+(pc(cuts[i+1])-pc(cuts[i]))+'%;background:'+c+'"></i>').join("")+'</div><div class="pin" style="left:'+pc(p)+'%"><b>'+esc(brl(p))+'</b></div><span class="tick" style="left:'+pc(a.compre)+'%">alvo '+esc(k(a.compre))+'</span>';
+  const d=p-a.compre;
+  $("gap").innerHTML=d<=0?"<strong>Abaixo do alvo de compra</strong> em "+esc(brl(-d))+".":"Faltam <strong>"+esc(brl(d))+"</strong> ("+Math.round(d/p*100)+"%) para chegar ao alvo de compra.";
+  const after=offers.filter(r=>pd(r.data)>=REAJ),minA=after.reduce((m,r)=>!m||r.pix<m.pix?r:m,null),minAll=offers.reduce((m,r)=>!m||r.pix<m.pix?r:m,null),off=ps.filter(r=>r.tipo==="oficial").at(-1);
+  const f=[];
+  if(minA)f.push(["Menor desde o reajuste",brl(minA.pix),minA.loja+", "+fd(minA.data)]);
+  if(minAll&&minAll!==minA)f.push(["Menor já visto",brl(minAll.pix),minAll.loja+", "+fd(minAll.data)]);
+  if(off)f.push(["Preço oficial Sony",brl(off.pix),"desde "+fd(off.data)]);
+  $("facts").innerHTML=f.map(x=>'<div><span>'+esc(x[0])+'</span><strong>'+esc(x[1])+'</strong><span>'+esc(x[2])+'</span></div>').join("");
+}
+const s=$("chart");
+function draw(){
+  const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+  const a=alvos[cur]||DEF[cur];let ps=mine();if(range==="reajuste")ps=ps.filter(r=>pd(r.data)>=REAJ);
+  $("ctitle").textContent="Histórico · "+M[cur];
+  if(!ps.length){s.innerHTML='<text x="12" y="30">Ainda sem registros neste período.</text>';return}
+  const L=W<520?52:64,R=18,T=16,B=30,iw=W-L-R,ih=H-T-B;
+  const ts=ps.map(r=>+pd(r.data)),now=+new Date();let t0=Math.min(...ts),t1=Math.max(now,...ts);if(t1-t0<864e5*20)t0=t1-864e5*20;
+  const vals=ps.map(r=>+r.pix);let y0=Math.min(...vals,a.compre)-300,y1=Math.max(...vals,a.normal)+300;
+  const step=(y1-y0)>3000?1000:500;y0=Math.floor(y0/step)*step;y1=Math.ceil(y1/step)*step;
+  const X=t=>L+(t-t0)/(t1-t0)*iw,Y=v=>T+(1-(v-y0)/(y1-y0))*ih,cl=v=>Math.max(y0,Math.min(y1,v));
+  let g="";
+  const bands=[[y0,a.compre,"var(--g)"],[a.compre,a.bom,"var(--y)"],[a.bom,a.normal,"var(--o)"],[a.normal,y1,"var(--r)"]];
+  bands.forEach(b=>{const lo=cl(b[0]),hi=cl(b[1]);if(hi>lo)g+='<rect x="'+L+'" y="'+Y(hi)+'" width="'+iw+'" height="'+(Y(lo)-Y(hi))+'" fill="'+b[2]+'" opacity=".13"/>'});
+  for(let v=y0;v<=y1;v+=step)g+='<line x1="'+L+'" x2="'+(L+iw)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="var(--line)"/><text x="'+(L-8)+'" y="'+(Y(v)+4)+'" text-anchor="end">'+esc(W<520?(v/1000).toLocaleString("pt-BR")+"k":k(v))+'</text>';
+  g+='<line x1="'+L+'" x2="'+(L+iw)+'" y1="'+Y(a.compre)+'" y2="'+Y(a.compre)+'" stroke="var(--g)" stroke-width="2" stroke-dasharray="6 5"/><text x="'+(L+6)+'" y="'+(Y(a.compre)+17)+'" style="fill:var(--g);font-weight:600">alvo '+esc(brl(a.compre))+'</text>';
+  const mo=new Date(t0);mo.setDate(1);mo.setMonth(mo.getMonth()+1);const span=(t1-t0)/864e5,every=span>400?3:span>150?2:1;let i=0;
+  while(+mo<=t1){if(i++%every===0||W>=700){const x=X(+mo);g+='<text x="'+x+'" y="'+(H-8)+'" text-anchor="middle">'+esc(mo.toLocaleDateString("pt-BR",{month:"short"}).replace(".","")+(mo.getMonth()===0||W>=700&&i===1?"/"+String(mo.getFullYear()).slice(2):""))+'</text>'}mo.setMonth(mo.getMonth()+1)}
+  const offers=ps.filter(r=>r.tipo!=="oficial");
+  if(offers.length>1)g+='<polyline fill="none" stroke="var(--acc)" stroke-width="2.5" stroke-linejoin="round" points="'+offers.map(r=>X(+pd(r.data))+","+Y(r.pix)).join(" ")+'"/>';
+  ps.forEach(r=>{const z=zone(r.pix,a),x=X(+pd(r.data)),y=Y(r.pix);g+=r.tipo==="oficial"?'<circle cx="'+x+'" cy="'+y+'" r="6" fill="var(--card)" stroke="var(--mut)" stroke-width="2"><title>'+esc(r.loja+" "+brl(r.pix))+'</title></circle>':'<circle cx="'+x+'" cy="'+y+'" r="6" fill="'+z[2]+'" stroke="var(--card)" stroke-width="2"><title>'+esc(fd(r.data)+" "+r.loja+" "+brl(r.pix))+'</title></circle>'});
+  const last=(offers.length?offers:ps).at(-1),lx=X(+pd(last.data)),ly=Y(last.pix);
+  g+='<text x="'+Math.min(lx,L+iw-4)+'" y="'+(ly-12)+'" text-anchor="end" style="font-weight:700">'+esc(brl(last.pix))+'</text>';
+  const mn=offers.reduce((m,r)=>!m||r.pix<m.pix?r:m,null);
+  if(mn&&mn!==last){const mx=X(+pd(mn.data)),my=Y(mn.pix);g+='<text x="'+Math.max(L+4,Math.min(mx,L+iw-80))+'" y="'+(my+22)+'" text-anchor="'+(mx>L+iw/2?"end":"start")+'">mínimo '+esc(brl(mn.pix))+'</text>'}
+  s.innerHTML=g;
+}
+const ro=new ResizeObserver(draw);ro.observe(s);
+function table(){
+  const a=alvos[cur]||DEF[cur];
+  $("rows").innerHTML=mine().slice().reverse().map(r=>{const z=zone(r.pix,a),link=/^https:\/\//.test(r.link||"")?' <a href="'+esc(r.link)+'" target="_blank" rel="noopener">ver</a>':"";
+    return '<tr><td data-l="Data" class="n" style="text-align:left">'+esc(fd(r.data))+'</td><td data-l="Loja">'+(r.tipo==="oficial"?"":'<span class="dot" style="background:'+z[2]+'"></span>')+esc(r.loja)+'</td><td data-l="Pix" class="n"><strong>'+esc(brl(r.pix))+'</strong></td><td data-l="Parcelado" class="n">'+(r.parcelado?esc(brl(r.parcelado)):"")+'</td><td data-l="Obs." class="obs">'+esc(r.obs||"")+link+'</td></tr>'}).join("")||'<tr><td colspan="5">Sem registros.</td></tr>';
+}
+function form(){const a=alvos[cur]||DEF[cur];$("alvosv").innerHTML=[["Compre agora até",a.compre,"var(--g)"],["Bom preço até",a.bom,"var(--y)"],["Normal até",a.normal,"var(--o)"]].map(x=>'<div><span><i class="dot" style="background:'+x[2]+'"></i>'+esc(x[0])+'</span><strong>'+esc(brl(x[1]))+'</strong></div>').join("")}
+function render(){header();hero();draw();table();form()}
+$("seg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.m;document.querySelectorAll("#seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));render()});
+$("rng").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;range=b.dataset.r;document.querySelectorAll("#rng button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()});
+async function load(manual){
+  if(manual)$("ref").textContent="Atualizando…";
+  try{
+    const r=await fetch("data/precos.json?t="+Date.now(),{cache:"no-store"});
+    if(!r.ok)throw new Error(r.status);
+    const j=await r.json();
+    if(Array.isArray(j.precos)&&j.precos.length)rows=j.precos;
+    if(j.alvos){const m={};for(const key of Object.keys(DEF))m[key]={...DEF[key],...(j.alvos[key]||{})};alvos=m}
+    st=j.status||null;live=true;
+    try{localStorage.setItem("ps5-cache",JSON.stringify(j))}catch(e){}
+  }catch(err){
+    try{const c=JSON.parse(localStorage.getItem("ps5-cache")||"null");if(c){if(c.precos?.length)rows=c.precos;if(c.alvos)alvos={...alvos,...c.alvos};st=c.status||null}}catch(e){}
+  }
+  render();
+  if(manual)setTimeout(()=>{$("ref").textContent="Atualizar"},500);
+}
+$("ref").addEventListener("click",()=>load(true));
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")load(false)});
+let topic="";try{topic=localStorage.getItem("ps5-ntfy")||""}catch(e){}
+$("topic").value=topic;
+$("ntfy").addEventListener("submit",e=>{
+  e.preventDefault();
+  const t=$("topic").value.trim().replace(/[^A-Za-z0-9_-]/g,"");
+  if(!t){$("topic").focus();return}
+  try{localStorage.setItem("ps5-ntfy",t)}catch(err){}
+  location.href="https://ntfy.sh/"+encodeURIComponent(t);
+});
+render();
+load(false);
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+}
+</script>
+</body>
+</html>
