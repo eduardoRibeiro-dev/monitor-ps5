@@ -140,7 +140,7 @@ a{color:var(--acc)}
   </section>
 
   <section class="card sec how">
-    <div><h2>Como os avisos chegam</h2><p class="note" style="margin-top:6px">O agente pesquisa as lojas confiáveis às 9h e às 19h e publica os preços aqui. Quando algum modelo cair até o seu alvo de compra, chega um push no ntfy com a loja e o link.</p></div>
+    <div><h2>Como os avisos chegam</h2><p class="note" style="margin-top:6px">O agente pesquisa as lojas confiáveis 4 vezes por dia (madrugada 3h, manhã 9h, tarde 15h, noite 21h), publica os preços aqui e manda um resumo no ntfy. Quando algum modelo cair até o seu alvo de compra, o aviso vem urgente, com a loja e o link.</p></div>
     <div><h2>Instalar</h2><p class="note" style="margin-top:6px">Android (Chrome): menu ⋮ → "Instalar app". iPhone (Safari): Compartilhar → "Adicionar à Tela de Início". O app funciona offline com os últimos preços baixados.</p></div>
   </section>
 </main>
@@ -172,7 +172,7 @@ const REAJ=pd("2026-04-02");
 const zones=a=>[["compre","Compre agora","var(--g)"],["bom","Bom preço","var(--y)"],["normal","Espere","var(--o)"],["caro","Caro","var(--r)"]];
 function zone(p,a){if(p<=a.compre)return zones()[0];if(p<=a.bom)return zones()[1];if(p<=a.normal)return zones()[2];return zones()[3]}
 const mine=()=>rows.filter(r=>r.modelo===cur&&Number(r.pix)>0).sort((x,y)=>pd(x.data)-pd(y.data));
-function nextRun(){const n=new Date(),h=n.getHours();if(h<9)return"hoje às 9h";if(h<19)return"hoje às 19h";return"amanhã às 9h"}
+function nextRun(){const h=new Date().getHours(),n=[3,9,15,21].find(x=>x>h);return n===undefined?"amanhã às 3h":"hoje às "+n+"h"}
 function header(){
   let t=live?"Dados ao vivo do agente":"Mostrando a cópia salva na página";
   if(st&&st.verificadoEm){const d=new Date(st.verificadoEm);if(!isNaN(d))t="Última verificação "+d.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"})+" às "+d.toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"})}
