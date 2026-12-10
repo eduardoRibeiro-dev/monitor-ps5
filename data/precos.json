@@ -1,24 +1,147 @@
 {
-  "atualizadoEm": "2026-12-10T09:15:00-03:00",
+  "atualizadoEm": "2026-12-10T15:10:00-03:00",
   "status": {
-    "verificadoEm": "2026-12-10T09:15:00-03:00",
+    "verificadoEm": "2026-12-10T15:10:00-03:00",
     "manchete": "Sem preço novo do PS5 Digital hoje; último visto R$ 4.599 (Amazon, 05/12) — caro. Disco: kit Amazon R$ 4.494,90 no Pix (09/12, só Prime) — espere.",
     "faixa": "sem-dados"
   },
-  "alvos": {"digital":{"compre":3500,"bom":3900,"normal":4300},"disco":{"compre":4000,"bom":4400,"normal":4800},"pro":{"compre":6000,"bom":6500,"normal":7000}},
+  "alvos": {
+    "digital": {
+      "compre": 3500,
+      "bom": 3900,
+      "normal": 4300
+    },
+    "disco": {
+      "compre": 4000,
+      "bom": 4400,
+      "normal": 4800
+    },
+    "pro": {
+      "compre": 6000,
+      "bom": 6500,
+      "normal": 7000
+    }
+  },
   "precos": [
-    {"data":"2025-11-27","modelo":"digital","loja":"Magalu","pix":2299,"obs":"Black Friday 2025, antes do reajuste","tipo":"oferta"},
-    {"data":"2025-11-27","modelo":"disco","loja":"Magalu","pix":2749,"obs":"Black Friday 2025, antes do reajuste","tipo":"oferta"},
-    {"data":"2026-04-02","modelo":"digital","loja":"Sony (oficial)","pix":4599.9,"parcelado":4599.9,"obs":"Preço sugerido após o reajuste","tipo":"oficial"},
-    {"data":"2026-04-02","modelo":"disco","loja":"Sony (oficial)","pix":5099.9,"parcelado":5099.9,"obs":"Preço sugerido após o reajuste","tipo":"oficial"},
-    {"data":"2026-04-02","modelo":"pro","loja":"Sony (oficial)","pix":7499.9,"parcelado":7499.9,"obs":"Preço sugerido após o reajuste","tipo":"oficial"},
-    {"data":"2026-11-26","modelo":"digital","loja":"Mercado Livre","pix":3376,"obs":"Black Friday 2026, oferta relâmpago","tipo":"oferta","link":"https://tecnoblog.net/achados/playstation-5-baixa-de-preco-na-black-november-com-cupom-exclusivo-prime/"},
-    {"data":"2026-11-27","modelo":"digital","loja":"Amazon","pix":4259,"obs":"Black Friday 2026","tipo":"oferta","link":"https://www.lance.com.br/lance-indica/black-friday-ps5-gta-6.html"},
-    {"data":"2026-11-27","modelo":"disco","loja":"Magalu","pix":4875.08,"parcelado":5299,"obs":"Black Friday 2026","tipo":"oferta","link":"https://gameoverdrive.com.br/ps5-black-friday-preco-pix-cartao-amazon-magalu/"},
-    {"data":"2026-11-30","modelo":"disco","loja":"KaBuM!","pix":4742.07,"parcelado":5099,"obs":"Com Astro's Playroom","tipo":"oferta","link":"https://antihype.com.br/c/games/cyber-monday-ps5-2026-preco-slim-pro-digital/"},
-    {"data":"2026-11-30","modelo":"pro","loja":"KaBuM!","pix":7899,"parcelado":7899,"obs":"2 TB, sem desconto no Pix","tipo":"oferta","link":"https://antihype.com.br/c/games/cyber-monday-ps5-2026-preco-slim-pro-digital/"},
-    {"data":"2026-12-04","modelo":"digital","loja":"Amazon","pix":4364.03,"parcelado":4499,"obs":"Kit Astro Bot + GT7","tipo":"oferta","link":"https://www.cupomdescontoo.com/2026/12/ps5-slim-digital-com-astro-bot-por-r.html"},
-    {"data":"2026-12-05","modelo":"digital","loja":"Amazon","pix":4599,"obs":"Kit Astro Bot + GT7, preço subiu","tipo":"oferta","link":"https://www.cupomdescontoo.com/2026/12/ps5-slim-digital-com-astro-bot-por-r.html"},
-    {"data":"2026-12-09","modelo":"disco","loja":"Amazon","pix":4494.9,"parcelado":4750.56,"obs":"Kit com Astro Bot + GT7; cupom R$ 350 só Prime","tipo":"oferta","link":"https://meups.com.br/promocoes/amazon-oferece-cupom-de-r-350-off-em-ps5-com-leitor-2-jogos/"}
+    {
+      "data": "2025-11-27",
+      "modelo": "digital",
+      "loja": "Magalu",
+      "pix": 2299,
+      "obs": "Black Friday 2025, antes do reajuste",
+      "tipo": "oferta"
+    },
+    {
+      "data": "2025-11-27",
+      "modelo": "disco",
+      "loja": "Magalu",
+      "pix": 2749,
+      "obs": "Black Friday 2025, antes do reajuste",
+      "tipo": "oferta"
+    },
+    {
+      "data": "2026-04-02",
+      "modelo": "digital",
+      "loja": "Sony (oficial)",
+      "pix": 4599.9,
+      "parcelado": 4599.9,
+      "obs": "Preço sugerido após o reajuste",
+      "tipo": "oficial"
+    },
+    {
+      "data": "2026-04-02",
+      "modelo": "disco",
+      "loja": "Sony (oficial)",
+      "pix": 5099.9,
+      "parcelado": 5099.9,
+      "obs": "Preço sugerido após o reajuste",
+      "tipo": "oficial"
+    },
+    {
+      "data": "2026-04-02",
+      "modelo": "pro",
+      "loja": "Sony (oficial)",
+      "pix": 7499.9,
+      "parcelado": 7499.9,
+      "obs": "Preço sugerido após o reajuste",
+      "tipo": "oficial"
+    },
+    {
+      "data": "2026-11-26",
+      "modelo": "digital",
+      "loja": "Mercado Livre",
+      "pix": 3376,
+      "obs": "Black Friday 2026, oferta relâmpago",
+      "tipo": "oferta",
+      "link": "https://tecnoblog.net/achados/playstation-5-baixa-de-preco-na-black-november-com-cupom-exclusivo-prime/"
+    },
+    {
+      "data": "2026-11-27",
+      "modelo": "digital",
+      "loja": "Amazon",
+      "pix": 4259,
+      "obs": "Black Friday 2026",
+      "tipo": "oferta",
+      "link": "https://www.lance.com.br/lance-indica/black-friday-ps5-gta-6.html"
+    },
+    {
+      "data": "2026-11-27",
+      "modelo": "disco",
+      "loja": "Magalu",
+      "pix": 4875.08,
+      "parcelado": 5299,
+      "obs": "Black Friday 2026",
+      "tipo": "oferta",
+      "link": "https://gameoverdrive.com.br/ps5-black-friday-preco-pix-cartao-amazon-magalu/"
+    },
+    {
+      "data": "2026-11-30",
+      "modelo": "disco",
+      "loja": "KaBuM!",
+      "pix": 4742.07,
+      "parcelado": 5099,
+      "obs": "Com Astro's Playroom",
+      "tipo": "oferta",
+      "link": "https://antihype.com.br/c/games/cyber-monday-ps5-2026-preco-slim-pro-digital/"
+    },
+    {
+      "data": "2026-11-30",
+      "modelo": "pro",
+      "loja": "KaBuM!",
+      "pix": 7899,
+      "parcelado": 7899,
+      "obs": "2 TB, sem desconto no Pix",
+      "tipo": "oferta",
+      "link": "https://antihype.com.br/c/games/cyber-monday-ps5-2026-preco-slim-pro-digital/"
+    },
+    {
+      "data": "2026-12-04",
+      "modelo": "digital",
+      "loja": "Amazon",
+      "pix": 4364.03,
+      "parcelado": 4499,
+      "obs": "Kit Astro Bot + GT7",
+      "tipo": "oferta",
+      "link": "https://www.cupomdescontoo.com/2026/12/ps5-slim-digital-com-astro-bot-por-r.html"
+    },
+    {
+      "data": "2026-12-05",
+      "modelo": "digital",
+      "loja": "Amazon",
+      "pix": 4599,
+      "obs": "Kit Astro Bot + GT7, preço subiu",
+      "tipo": "oferta",
+      "link": "https://www.cupomdescontoo.com/2026/12/ps5-slim-digital-com-astro-bot-por-r.html"
+    },
+    {
+      "data": "2026-12-09",
+      "modelo": "disco",
+      "loja": "Amazon",
+      "pix": 4494.9,
+      "parcelado": 4750.56,
+      "obs": "Kit com Astro Bot + GT7; cupom R$ 350 só Prime",
+      "tipo": "oferta",
+      "link": "https://meups.com.br/promocoes/amazon-oferece-cupom-de-r-350-off-em-ps5-com-leitor-2-jogos/"
+    }
   ]
 }
