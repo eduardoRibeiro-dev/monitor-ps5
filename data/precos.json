@@ -1,9 +1,9 @@
 {
-  "atualizadoEm": "2026-12-11T15:10:00-03:00",
+  "atualizadoEm": "2026-12-21T16:55:00-03:00",
   "status": {
-    "verificadoEm": "2026-12-11T15:10:00-03:00",
-    "manchete": "Sem preço novo confirmado do PS5 Digital hoje; último visto R$ 4.599 (Amazon, 05/12) — caro. Disco: kit Amazon R$ 4.494,90 no Pix (09/12, só Prime) — espere.",
-    "faixa": "sem-dados"
+    "verificadoEm": "2026-12-21T16:55:00-03:00",
+    "manchete": "PS5 Digital hoje: R$ 4.231,08 no Pix (KaBuM!, vendido por Magalu) — espere. Disco: R$ 4.799 com Wolverine (KaBuM!) — espere. Pro sem preço novo.",
+    "faixa": "normal"
   },
   "alvos": {
     "digital": {
@@ -142,6 +142,26 @@
       "obs": "Kit com Astro Bot + GT7; cupom R$ 350 só Prime",
       "tipo": "oferta",
       "link": "https://meups.com.br/promocoes/amazon-oferece-cupom-de-r-350-off-em-ps5-com-leitor-2-jogos/"
+    },
+    {
+      "data": "2026-12-21",
+      "modelo": "digital",
+      "loja": "KaBuM!",
+      "pix": 4231.08,
+      "parcelado": 4599,
+      "obs": "Vendido e entregue por Magalu, no site da KaBuM!",
+      "tipo": "oferta",
+      "link": "https://www.kabum.com.br/produto/939944/console-playstation-5-slim-digital-edition-825gb-usb-hdmi-branco"
+    },
+    {
+      "data": "2026-12-21",
+      "modelo": "disco",
+      "loja": "KaBuM!",
+      "pix": 4799,
+      "parcelado": 4799,
+      "obs": "Kit com Marvel's Wolverine + GT7 e Astro Bot; sem desconto no Pix",
+      "tipo": "oferta",
+      "link": "https://www.kabum.com.br/produto/1095506/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-jogo-marvels-wolverine-ps5"
     }
   ]
 }
