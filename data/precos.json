@@ -1,9 +1,9 @@
 {
-  "atualizadoEm": "2026-12-21T16:55:00-03:00",
+  "atualizadoEm": "2026-12-21T21:15:00-03:00",
   "status": {
-    "verificadoEm": "2026-12-21T16:55:00-03:00",
-    "manchete": "PS5 Digital hoje: R$ 4.231,08 no Pix (KaBuM!, vendido por Magalu) — espere. Disco: R$ 4.799 com Wolverine (KaBuM!) — espere. Pro sem preço novo.",
-    "faixa": "normal"
+    "verificadoEm": "2026-12-21T21:15:00-03:00",
+    "manchete": "PS5 Digital agora: R$ 4.599 (Magalu) — caro. A oferta de R$ 4.231,08 na KaBuM! esgotou. Disco: R$ 4.799 com Wolverine (KaBuM!) — espere. Pro sem preço novo.",
+    "faixa": "caro"
   },
   "alvos": {
     "digital": {
@@ -162,6 +162,16 @@
       "obs": "Kit com Marvel's Wolverine + GT7 e Astro Bot; sem desconto no Pix",
       "tipo": "oferta",
       "link": "https://www.kabum.com.br/produto/1095506/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-jogo-marvels-wolverine-ps5"
+    },
+    {
+      "data": "2026-12-21",
+      "modelo": "digital",
+      "loja": "Magalu",
+      "pix": 4599,
+      "parcelado": 4599,
+      "obs": "Vendido por Magalu, sem desconto no Pix",
+      "tipo": "oferta",
+      "link": "https://www.magazineluiza.com.br/playstation-5-edicao-digital-825gb-1-controle-branco-sony/p/240590700/ga/gap5/?seller_id=magazineluiza"
     }
   ]
 }
