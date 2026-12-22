@@ -1,9 +1,9 @@
 {
-  "atualizadoEm": "2026-12-22T09:13:00-03:00",
+  "atualizadoEm": "2026-12-22T15:13:00-03:00",
   "status": {
-    "verificadoEm": "2026-12-22T09:13:00-03:00",
-    "manchete": "PS5 Digital: R$ 4.379,90 com Astro Bot + GT7 (Amazon, visto no Promobit) — caro. Disco: R$ 4.799 com Wolverine (KaBuM!) — espere. Pro sem preço novo.",
-    "faixa": "caro"
+    "verificadoEm": "2026-12-22T15:13:00-03:00",
+    "manchete": "PS5 Digital: R$ 4.299,99 com Astro Bot + GT7 (Amazon, visto no Promobit) — espere. Disco: R$ 4.799 com Wolverine (KaBuM!) — espere. Pro sem preço novo.",
+    "faixa": "normal"
   },
   "alvos": {
     "digital": {
@@ -191,6 +191,15 @@
       "obs": "Kit com Marvel's Wolverine + GT7 e Astro Bot; sem desconto no Pix",
       "tipo": "oferta",
       "link": "https://www.kabum.com.br/produto/1095506/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-jogo-marvels-wolverine-ps5"
+    },
+    {
+      "data": "2026-12-22",
+      "modelo": "digital",
+      "loja": "Amazon",
+      "pix": 4299.99,
+      "obs": "Kit Astro Bot + GT7; preço visto no Promobit, não conferido na Amazon",
+      "tipo": "oferta",
+      "link": "https://www.promobit.com.br/oferta/console-sony-playstation-5-edicao-slim-digital-bundle-astro-bot-gran-turismo-3348829/"
     }
   ]
 }
