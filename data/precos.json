@@ -1,8 +1,8 @@
 {
-  "atualizadoEm": "2026-12-23T03:13:00-03:00",
+  "atualizadoEm": "2026-12-23T09:15:00-03:00",
   "status": {
-    "verificadoEm": "2026-12-23T03:13:00-03:00",
-    "manchete": "PS5 Digital: R$ 4.299,90 com Astro Bot + GT7 (Amazon, visto no Tekimobile) — espere. Disco: R$ 4.799 com Wolverine (KaBuM!) — espere. Pro: R$ 7.990 (KaBuM!) — caro.",
+    "verificadoEm": "2026-12-23T09:15:00-03:00",
+    "manchete": "PS5 Digital: R$ 4.299,90 com Astro Bot + GT7 (Amazon, visto no Tekimobile) — espere. Disco: R$ 4.799 com Wolverine (KaBuM!) — espere. Pro: esgotou na KaBuM!; R$ 7.999,90 na Amazon (visto em 22/12) — caro.",
     "faixa": "normal"
   },
   "alvos": {
@@ -200,6 +200,15 @@
       "obs": "Kit Astro Bot + GT7; preço visto no Promobit, não conferido na Amazon",
       "tipo": "oferta",
       "link": "https://www.promobit.com.br/oferta/console-playstation-5-slim-digital-825gb-pacote-astro-bot-e-gran-turismo-7-3350208/"
+    },
+    {
+      "data": "2026-12-22",
+      "modelo": "pro",
+      "loja": "Amazon",
+      "pix": 7999.9,
+      "obs": "2 TB, vendido por Amazon; preço visto no Anti/Hype, não conferido na Amazon",
+      "tipo": "oferta",
+      "link": "https://antihype.com.br/c/games/ps5-pro-saiu-de-linha-quando-volta-estoque-brasil/"
     },
     {
       "data": "2026-12-22",
