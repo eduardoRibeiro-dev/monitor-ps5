@@ -1,9 +1,9 @@
 {
-  "atualizadoEm": "2026-12-23T15:15:00-03:00",
+  "atualizadoEm": "2026-12-24T10:35:00-03:00",
   "status": {
-    "verificadoEm": "2026-12-23T15:15:00-03:00",
-    "manchete": "PS5 Digital: R$ 4.231,08 no Pix (KaBuM!, vendido por Magalu) — espere. Disco: R$ 4.799 com Wolverine (KaBuM!) — espere. Pro: R$ 7.990, de volta ao estoque da KaBuM! — caro.",
-    "faixa": "normal"
+    "verificadoEm": "2026-12-24T10:35:00-03:00",
+    "manchete": "PS5 Digital subiu para R$ 4.599 (KaBuM! e Amazon, com 2 jogos) — caro. Disco: R$ 4.799 com Wolverine (KaBuM!) — espere. Pro: esgotado na KaBuM!; último preço R$ 7.990 em 23/12.",
+    "faixa": "caro"
   },
   "alvos": {
     "digital": {
@@ -259,6 +259,45 @@
       "obs": "Vendido e entregue por Magalu, no site da KaBuM!; sem jogos",
       "tipo": "oferta",
       "link": "https://www.kabum.com.br/produto/939944/console-playstation-5-slim-digital-edition-825gb-usb-hdmi-branco"
+    },
+    {
+      "data": "2026-12-24",
+      "modelo": "digital",
+      "loja": "KaBuM!",
+      "pix": 4599,
+      "parcelado": 4599,
+      "obs": "Kit Astro Bot + GT7, vendido por KaBuM!; sem desconto no Pix",
+      "tipo": "oferta",
+      "link": "https://www.kabum.com.br/produto/989702/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital"
+    },
+    {
+      "data": "2026-12-24",
+      "modelo": "digital",
+      "loja": "Amazon",
+      "pix": 4599,
+      "obs": "Kit Astro Bot + GT7; preço visto no Tekimobile, não conferido na Amazon",
+      "tipo": "oferta",
+      "link": "https://tekimobile.com/promocoes/playstation-5-slim-digital-825-gb-sai-por-na-amazon"
+    },
+    {
+      "data": "2026-12-24",
+      "modelo": "disco",
+      "loja": "KaBuM!",
+      "pix": 4799,
+      "parcelado": 4799,
+      "obs": "Kit com Marvel's Wolverine + GT7 e Astro Bot; sem desconto no Pix",
+      "tipo": "oferta",
+      "link": "https://www.kabum.com.br/produto/1095506/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-jogo-marvels-wolverine-ps5"
+    },
+    {
+      "data": "2026-12-24",
+      "modelo": "disco",
+      "loja": "Magalu",
+      "pix": 5099,
+      "parcelado": 5099,
+      "obs": "Vendido por Magalu; sem desconto no Pix",
+      "tipo": "oferta",
+      "link": "https://www.magazineluiza.com.br/playstation-5-slim-disk-1tb-1-controle-branco-sony/p/240590800/ga/gap5/?seller_id=magazineluiza"
     }
   ]
 }
