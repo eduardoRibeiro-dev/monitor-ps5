@@ -1,8 +1,8 @@
 {
-  "atualizadoEm": "2026-12-24T15:12:00-03:00",
+  "atualizadoEm": "2026-12-24T21:15:00-03:00",
   "status": {
-    "verificadoEm": "2026-12-24T15:12:00-03:00",
-    "manchete": "PS5 Digital segue em R$ 4.599 (KaBuM! e Amazon, com 2 jogos) — caro. Disco: R$ 4.799 com Wolverine (KaBuM!) — espere. Pro: esgotado na KaBuM!; último preço R$ 7.990 em 23/12.",
+    "verificadoEm": "2026-12-24T21:15:00-03:00",
+    "manchete": "PS5 Digital: mínima do dia R$ 4.349,90 (Amazon, com 2 jogos), mas já marcava R$ 4.699 às 15h — caro. Esgotado na KaBuM!. Disco: R$ 4.799 com Wolverine (KaBuM!, visto mais cedo) — espere. Pro: último preço R$ 7.990 em 23/12.",
     "faixa": "caro"
   },
   "alvos": {
@@ -274,8 +274,8 @@
       "data": "2026-12-24",
       "modelo": "digital",
       "loja": "Amazon",
-      "pix": 4599,
-      "obs": "Kit Astro Bot + GT7; preço visto no Tekimobile, não conferido na Amazon",
+      "pix": 4349.9,
+      "obs": "Kit Astro Bot + GT7; mínima do dia no Tekimobile, que às 15h01 já marcava R$ 4.699; não conferido na Amazon",
       "tipo": "oferta",
       "link": "https://tekimobile.com/promocoes/playstation-5-slim-digital-825-gb-sai-por-na-amazon"
     },
