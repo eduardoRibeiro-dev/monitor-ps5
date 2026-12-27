@@ -1,8 +1,8 @@
 {
-  "atualizadoEm": "2026-12-24T21:15:00-03:00",
+  "atualizadoEm": "2026-12-27T19:52:00-03:00",
   "status": {
-    "verificadoEm": "2026-12-24T21:15:00-03:00",
-    "manchete": "PS5 Digital: mínima do dia R$ 4.349,90 (Amazon, com 2 jogos), mas já marcava R$ 4.699 às 15h — caro. Esgotado na KaBuM!. Disco: R$ 4.799 com Wolverine (KaBuM!, visto mais cedo) — espere. Pro: último preço R$ 7.990 em 23/12.",
+    "verificadoEm": "2026-12-27T19:52:00-03:00",
+    "manchete": "PS5 Digital: R$ 4.599 (vendido por Magalu, no site da Americanas) — caro. Disco: R$ 4.799 com FC 26 + 2 jogos (KaBuM!) — espere. Pro: R$ 7.999,90 (Amazon) — caro.",
     "faixa": "caro"
   },
   "alvos": {
@@ -298,6 +298,54 @@
       "obs": "Vendido por Magalu; sem desconto no Pix",
       "tipo": "oferta",
       "link": "https://www.magazineluiza.com.br/playstation-5-slim-disk-1tb-1-controle-branco-sony/p/240590800/ga/gap5/?seller_id=magazineluiza"
+    },
+    {
+      "data": "2026-12-26",
+      "modelo": "digital",
+      "loja": "Amazon",
+      "pix": 4599,
+      "obs": "Kit Astro Bot + GT7; mínima do dia no Tekimobile, não conferido na Amazon",
+      "tipo": "oferta",
+      "link": "https://tekimobile.com/promocoes/playstation-5-slim-digital-825-gb-sai-por-na-amazon"
+    },
+    {
+      "data": "2026-12-27",
+      "modelo": "digital",
+      "loja": "Amazon",
+      "pix": 4699,
+      "obs": "Kit Astro Bot + GT7; preço visto no Tekimobile e SetupBarato, não conferido na Amazon",
+      "tipo": "oferta",
+      "link": "https://tekimobile.com/promocoes/playstation-5-slim-digital-825-gb-sai-por-na-amazon"
+    },
+    {
+      "data": "2026-12-27",
+      "modelo": "digital",
+      "loja": "Magalu",
+      "pix": 4599,
+      "parcelado": 4599,
+      "obs": "Vendido por Magalu, no site da Americanas; sem jogos e sem desconto no Pix",
+      "tipo": "oferta",
+      "link": "https://www.americanas.com.br/playstation-5-edicao-digital-825gb-1-controle-branco-sony-8299917/p"
+    },
+    {
+      "data": "2026-12-27",
+      "modelo": "disco",
+      "loja": "KaBuM!",
+      "pix": 4799,
+      "parcelado": 4799,
+      "obs": "Kit com EA Sports FC 26 + GT7 e Astro Bot; sem desconto no Pix",
+      "tipo": "oferta",
+      "link": "https://www.kabum.com.br/produto/1095505/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-jogo-ea-sports-fc-26-ps5"
+    },
+    {
+      "data": "2026-12-27",
+      "modelo": "pro",
+      "loja": "Amazon",
+      "pix": 7999.9,
+      "parcelado": 7999.9,
+      "obs": "2 TB; preço visto no SetupBarato às 17h31, não conferido na Amazon",
+      "tipo": "oferta",
+      "link": "https://setupbarato.com.br/modelo/consoles/ps5pro--cmqgm9oi0046jlh11889b479t"
     }
   ]
 }
