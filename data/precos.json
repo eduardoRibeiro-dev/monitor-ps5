@@ -1,8 +1,8 @@
 {
-  "atualizadoEm": "2026-12-28T09:15:00-03:00",
+  "atualizadoEm": "2026-12-28T15:15:00-03:00",
   "status": {
-    "verificadoEm": "2026-12-28T09:15:00-03:00",
-    "manchete": "PS5 Digital: R$ 4.599 com Astro Bot + GT7 (KaBuM!) — caro. Disco: R$ 4.799 com FC 26 + 2 jogos (KaBuM!) — espere. Pro: R$ 7.999,90 (Amazon) — caro.",
+    "verificadoEm": "2026-12-28T15:15:00-03:00",
+    "manchete": "PS5 Digital: R$ 4.399,90 com Astro Bot + GT7 (Amazon, visto no Tekimobile) — caro. Disco: R$ 4.799 com FC 26 + 2 jogos (KaBuM!) — espere. Pro: R$ 7.990 (KaBuM!) — caro.",
     "faixa": "caro"
   },
   "alvos": {
@@ -360,8 +360,8 @@
       "data": "2026-12-28",
       "modelo": "digital",
       "loja": "Amazon",
-      "pix": 4699,
-      "obs": "Kit Astro Bot + GT7; preço visto no Tekimobile (conferido 28/12 às 00h43), não conferido na Amazon",
+      "pix": 4399.9,
+      "obs": "Kit Astro Bot + GT7; mínima do dia no Tekimobile (12h25), mas o SetupBarato mostra R$ 4.599; não conferido na Amazon",
       "tipo": "oferta",
       "link": "https://tekimobile.com/promocoes/playstation-5-slim-digital-825-gb-sai-por-na-amazon"
     },
@@ -394,6 +394,16 @@
       "obs": "2 TB; preço visto no SetupBarato às 06h48, não conferido na Amazon",
       "tipo": "oferta",
       "link": "https://setupbarato.com.br/modelo/consoles/ps5pro--cmqgm9oi0046jlh11889b479t"
+    },
+    {
+      "data": "2026-12-28",
+      "modelo": "pro",
+      "loja": "KaBuM!",
+      "pix": 7990,
+      "parcelado": 7990,
+      "obs": "2 TB, vendido por KaBuM!; sem desconto no Pix",
+      "tipo": "oferta",
+      "link": "https://www.kabum.com.br/produto/636960/console-playstation-5-pro-sony-ssd-2tb-com-controle-sem-fio-dualsense-branco-1000046552"
     }
   ]
 }
