@@ -1,8 +1,8 @@
 {
-  "atualizadoEm": "2026-12-28T03:15:00-03:00",
+  "atualizadoEm": "2026-12-28T09:15:00-03:00",
   "status": {
-    "verificadoEm": "2026-12-28T03:15:00-03:00",
-    "manchete": "PS5 Digital: R$ 4.599 (vendido por Magalu, no site da Americanas) — caro. Disco: R$ 4.799 com FC 26 + 2 jogos (KaBuM!) — espere. Pro: R$ 7.999,90 (Amazon, visto em 27/12) — caro.",
+    "verificadoEm": "2026-12-28T09:15:00-03:00",
+    "manchete": "PS5 Digital: R$ 4.599 com Astro Bot + GT7 (KaBuM!) — caro. Disco: R$ 4.799 com FC 26 + 2 jogos (KaBuM!) — espere. Pro: R$ 7.999,90 (Amazon) — caro.",
     "faixa": "caro"
   },
   "alvos": {
@@ -374,6 +374,26 @@
       "obs": "Kit com EA Sports FC 26 + GT7 e Astro Bot; sem desconto no Pix",
       "tipo": "oferta",
       "link": "https://www.kabum.com.br/produto/1095505/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-jogo-ea-sports-fc-26-ps5"
+    },
+    {
+      "data": "2026-12-28",
+      "modelo": "digital",
+      "loja": "KaBuM!",
+      "pix": 4599,
+      "parcelado": 4599,
+      "obs": "Kit Astro Bot + GT7, vendido por KaBuM!; sem desconto no Pix",
+      "tipo": "oferta",
+      "link": "https://www.kabum.com.br/produto/989702/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital"
+    },
+    {
+      "data": "2026-12-28",
+      "modelo": "pro",
+      "loja": "Amazon",
+      "pix": 7999.9,
+      "parcelado": 7999.9,
+      "obs": "2 TB; preço visto no SetupBarato às 06h48, não conferido na Amazon",
+      "tipo": "oferta",
+      "link": "https://setupbarato.com.br/modelo/consoles/ps5pro--cmqgm9oi0046jlh11889b479t"
     }
   ]
 }
