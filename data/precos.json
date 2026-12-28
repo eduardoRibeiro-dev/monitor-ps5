@@ -1,8 +1,8 @@
 {
-  "atualizadoEm": "2026-12-27T21:15:00-03:00",
+  "atualizadoEm": "2026-12-28T03:15:00-03:00",
   "status": {
-    "verificadoEm": "2026-12-27T21:15:00-03:00",
-    "manchete": "PS5 Digital: R$ 4.599 (vendido por Magalu, no site da Americanas) — caro. Disco: R$ 4.799 com FC 26 + 2 jogos (KaBuM!) — espere. Pro: R$ 7.999,90 (Amazon) — caro.",
+    "verificadoEm": "2026-12-28T03:15:00-03:00",
+    "manchete": "PS5 Digital: R$ 4.599 (vendido por Magalu, no site da Americanas) — caro. Disco: R$ 4.799 com FC 26 + 2 jogos (KaBuM!) — espere. Pro: R$ 7.999,90 (Amazon, visto em 27/12) — caro.",
     "faixa": "caro"
   },
   "alvos": {
@@ -346,6 +346,34 @@
       "obs": "2 TB; preço visto no SetupBarato às 17h31, não conferido na Amazon",
       "tipo": "oferta",
       "link": "https://setupbarato.com.br/modelo/consoles/ps5pro--cmqgm9oi0046jlh11889b479t"
+    },
+    {
+      "data": "2026-12-28",
+      "modelo": "digital",
+      "loja": "Magalu",
+      "pix": 4599,
+      "obs": "Vendido por Magalu, no site da Americanas; sem jogos; parcelado não informado",
+      "tipo": "oferta",
+      "link": "https://www.americanas.com.br/playstation-5-edicao-digital-825gb-1-controle-branco-sony-8299917/p"
+    },
+    {
+      "data": "2026-12-28",
+      "modelo": "digital",
+      "loja": "Amazon",
+      "pix": 4699,
+      "obs": "Kit Astro Bot + GT7; preço visto no Tekimobile (conferido 28/12 às 00h43), não conferido na Amazon",
+      "tipo": "oferta",
+      "link": "https://tekimobile.com/promocoes/playstation-5-slim-digital-825-gb-sai-por-na-amazon"
+    },
+    {
+      "data": "2026-12-28",
+      "modelo": "disco",
+      "loja": "KaBuM!",
+      "pix": 4799,
+      "parcelado": 4799,
+      "obs": "Kit com EA Sports FC 26 + GT7 e Astro Bot; sem desconto no Pix",
+      "tipo": "oferta",
+      "link": "https://www.kabum.com.br/produto/1095505/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-jogo-ea-sports-fc-26-ps5"
     }
   ]
 }
