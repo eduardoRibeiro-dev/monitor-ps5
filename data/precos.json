@@ -1,8 +1,8 @@
 {
-  "atualizadoEm": "2026-12-28T15:15:00-03:00",
+  "atualizadoEm": "2026-12-28T21:15:00-03:00",
   "status": {
-    "verificadoEm": "2026-12-28T15:15:00-03:00",
-    "manchete": "PS5 Digital: R$ 4.399,90 com Astro Bot + GT7 (Amazon, visto no Tekimobile) — caro. Disco: R$ 4.799 com FC 26 + 2 jogos (KaBuM!) — espere. Pro: R$ 7.990 (KaBuM!) — caro.",
+    "verificadoEm": "2026-12-28T21:15:00-03:00",
+    "manchete": "PS5 Digital: R$ 4.399,90 com Astro Bot + GT7 (Amazon, visto no Tekimobile) — caro. Disco: R$ 4.799 com FC 26 + 2 jogos (KaBuM!) — espere. Pro: R$ 7.990 (Amazon, visto no SetupBarato) — caro; esgotou na KaBuM!.",
     "faixa": "caro"
   },
   "alvos": {
@@ -389,9 +389,9 @@
       "data": "2026-12-28",
       "modelo": "pro",
       "loja": "Amazon",
-      "pix": 7999.9,
-      "parcelado": 7999.9,
-      "obs": "2 TB; preço visto no SetupBarato às 06h48, não conferido na Amazon",
+      "pix": 7990,
+      "parcelado": 7990,
+      "obs": "2 TB; preço visto no SetupBarato às 16h21, não conferido na Amazon",
       "tipo": "oferta",
       "link": "https://setupbarato.com.br/modelo/consoles/ps5pro--cmqgm9oi0046jlh11889b479t"
     },
