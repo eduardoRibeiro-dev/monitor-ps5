@@ -1,9 +1,9 @@
 {
-  "atualizadoEm": "2026-12-29T15:20:00-03:00",
+  "atualizadoEm": "2026-12-29T21:20:00-03:00",
   "status": {
-    "verificadoEm": "2026-12-29T15:20:00-03:00",
+    "verificadoEm": "2026-12-29T21:20:00-03:00",
     "faixa": "caro",
-    "manchete": "PS5 Digital: R$ 4.358,19 com Astro Bot + GT7 (Amazon, visto no Tekimobile) — caro. Disco: R$ 4.749 (loja oficial Magalu no Mercado Livre, visto em 28/12) — espere. Pro: R$ 7.999,90 (Amazon) — caro; esgotou na KaBuM!."
+    "manchete": "PS5 Digital: R$ 4.599 com Astro Bot + GT7 (KaBuM!; mesmo preço na Amazon, visto no Tekimobile) — caro; os R$ 4.358,19 da tarde acabaram. Disco: R$ 5.099 (KaBuM!) — caro; os R$ 4.749 no Mercado Livre foram vistos em 28/12. Pro: R$ 7.999,90 (Amazon) — caro."
   },
   "alvos": {
     "digital": {
@@ -146,22 +146,21 @@
     {
       "data": "2026-12-21",
       "modelo": "digital",
+      "loja": "Amazon",
+      "pix": 4379.9,
+      "obs": "Kit Astro Bot + GT7; preço visto no Promobit, não conferido na Amazon",
+      "tipo": "oferta",
+      "link": "https://www.promobit.com.br/oferta/console-playstation-5-digital-bundle-astro-bot-gran-turismo-3346723/"
+    },
+    {
+      "data": "2026-12-21",
+      "modelo": "digital",
       "loja": "KaBuM!",
       "pix": 4231.08,
       "parcelado": 4599,
       "obs": "Vendido e entregue por Magalu, no site da KaBuM!",
       "tipo": "oferta",
       "link": "https://www.kabum.com.br/produto/939944/console-playstation-5-slim-digital-edition-825gb-usb-hdmi-branco"
-    },
-    {
-      "data": "2026-12-21",
-      "modelo": "disco",
-      "loja": "KaBuM!",
-      "pix": 4799,
-      "parcelado": 4799,
-      "obs": "Kit com Marvel's Wolverine + GT7 e Astro Bot; sem desconto no Pix",
-      "tipo": "oferta",
-      "link": "https://www.kabum.com.br/produto/1095506/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-jogo-marvels-wolverine-ps5"
     },
     {
       "data": "2026-12-21",
@@ -175,15 +174,6 @@
     },
     {
       "data": "2026-12-21",
-      "modelo": "digital",
-      "loja": "Amazon",
-      "pix": 4379.9,
-      "obs": "Kit Astro Bot + GT7; preço visto no Promobit, não conferido na Amazon",
-      "tipo": "oferta",
-      "link": "https://www.promobit.com.br/oferta/console-playstation-5-digital-bundle-astro-bot-gran-turismo-3346723/"
-    },
-    {
-      "data": "2026-12-22",
       "modelo": "disco",
       "loja": "KaBuM!",
       "pix": 4799,
@@ -200,6 +190,16 @@
       "obs": "Kit Astro Bot + GT7; preço visto no Promobit, não conferido na Amazon",
       "tipo": "oferta",
       "link": "https://www.promobit.com.br/oferta/console-playstation-5-slim-digital-825gb-pacote-astro-bot-e-gran-turismo-7-3350208/"
+    },
+    {
+      "data": "2026-12-22",
+      "modelo": "disco",
+      "loja": "KaBuM!",
+      "pix": 4799,
+      "parcelado": 4799,
+      "obs": "Kit com Marvel's Wolverine + GT7 e Astro Bot; sem desconto no Pix",
+      "tipo": "oferta",
+      "link": "https://www.kabum.com.br/produto/1095506/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-jogo-marvels-wolverine-ps5"
     },
     {
       "data": "2026-12-22",
@@ -232,6 +232,16 @@
     },
     {
       "data": "2026-12-23",
+      "modelo": "digital",
+      "loja": "KaBuM!",
+      "pix": 4231.08,
+      "parcelado": 4599,
+      "obs": "Vendido e entregue por Magalu, no site da KaBuM!; sem jogos",
+      "tipo": "oferta",
+      "link": "https://www.kabum.com.br/produto/939944/console-playstation-5-slim-digital-edition-825gb-usb-hdmi-branco"
+    },
+    {
+      "data": "2026-12-23",
       "modelo": "disco",
       "loja": "KaBuM!",
       "pix": 4799,
@@ -251,14 +261,13 @@
       "link": "https://www.kabum.com.br/produto/636960/console-playstation-5-pro-sony-ssd-2tb-com-controle-sem-fio-dualsense-branco-1000046552"
     },
     {
-      "data": "2026-12-23",
+      "data": "2026-12-24",
       "modelo": "digital",
-      "loja": "KaBuM!",
-      "pix": 4231.08,
-      "parcelado": 4599,
-      "obs": "Vendido e entregue por Magalu, no site da KaBuM!; sem jogos",
+      "loja": "Amazon",
+      "pix": 4349.9,
+      "obs": "Kit Astro Bot + GT7; mínima do dia no Tekimobile, que às 15h01 já marcava R$ 4.699; não conferido na Amazon",
       "tipo": "oferta",
-      "link": "https://www.kabum.com.br/produto/939944/console-playstation-5-slim-digital-edition-825gb-usb-hdmi-branco"
+      "link": "https://tekimobile.com/promocoes/playstation-5-slim-digital-825-gb-sai-por-na-amazon"
     },
     {
       "data": "2026-12-24",
@@ -269,15 +278,6 @@
       "obs": "Kit Astro Bot + GT7, vendido por KaBuM!; sem desconto no Pix",
       "tipo": "oferta",
       "link": "https://www.kabum.com.br/produto/989702/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital"
-    },
-    {
-      "data": "2026-12-24",
-      "modelo": "digital",
-      "loja": "Amazon",
-      "pix": 4349.9,
-      "obs": "Kit Astro Bot + GT7; mínima do dia no Tekimobile, que às 15h01 já marcava R$ 4.699; não conferido na Amazon",
-      "tipo": "oferta",
-      "link": "https://tekimobile.com/promocoes/playstation-5-slim-digital-825-gb-sai-por-na-amazon"
     },
     {
       "data": "2026-12-24",
@@ -350,20 +350,30 @@
     {
       "data": "2026-12-28",
       "modelo": "digital",
-      "loja": "Magalu",
-      "pix": 4599,
-      "obs": "Vendido por Magalu, no site da Americanas; sem jogos; parcelado não informado",
-      "tipo": "oferta",
-      "link": "https://www.americanas.com.br/playstation-5-edicao-digital-825gb-1-controle-branco-sony-8299917/p"
-    },
-    {
-      "data": "2026-12-28",
-      "modelo": "digital",
       "loja": "Amazon",
       "pix": 4399.9,
       "obs": "Kit Astro Bot + GT7; mínima do dia no Tekimobile (12h25), mas o SetupBarato mostra R$ 4.599; não conferido na Amazon",
       "tipo": "oferta",
       "link": "https://tekimobile.com/promocoes/playstation-5-slim-digital-825-gb-sai-por-na-amazon"
+    },
+    {
+      "data": "2026-12-28",
+      "modelo": "digital",
+      "loja": "KaBuM!",
+      "pix": 4599,
+      "parcelado": 4599,
+      "obs": "Kit Astro Bot + GT7, vendido por KaBuM!; sem desconto no Pix",
+      "tipo": "oferta",
+      "link": "https://www.kabum.com.br/produto/989702/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital"
+    },
+    {
+      "data": "2026-12-28",
+      "modelo": "digital",
+      "loja": "Magalu",
+      "pix": 4599,
+      "obs": "Vendido por Magalu, no site da Americanas; sem jogos; parcelado não informado",
+      "tipo": "oferta",
+      "link": "https://www.americanas.com.br/playstation-5-edicao-digital-825gb-1-controle-branco-sony-8299917/p"
     },
     {
       "data": "2026-12-28",
@@ -377,13 +387,12 @@
     },
     {
       "data": "2026-12-28",
-      "modelo": "digital",
-      "loja": "KaBuM!",
-      "pix": 4599,
-      "parcelado": 4599,
-      "obs": "Kit Astro Bot + GT7, vendido por KaBuM!; sem desconto no Pix",
+      "modelo": "disco",
+      "loja": "Mercado Livre",
+      "pix": 4749,
+      "obs": "Loja oficial Magalu, sem jogos; até 15x sem juros (total não informado); visto no CupomDescontoo em 28/12, não conferido no Mercado Livre",
       "tipo": "oferta",
-      "link": "https://www.kabum.com.br/produto/989702/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital"
+      "link": "https://www.cupomdescontoo.com/2026/12/ps5-slim-disk-1tb-r-4749-no-pix-ou-15x.html"
     },
     {
       "data": "2026-12-28",
@@ -404,15 +413,6 @@
       "obs": "2 TB, vendido por KaBuM!; sem desconto no Pix",
       "tipo": "oferta",
       "link": "https://www.kabum.com.br/produto/636960/console-playstation-5-pro-sony-ssd-2tb-com-controle-sem-fio-dualsense-branco-1000046552"
-    },
-    {
-      "data": "2026-12-28",
-      "modelo": "disco",
-      "loja": "Mercado Livre",
-      "pix": 4749,
-      "obs": "Loja oficial Magalu, sem jogos; até 15x sem juros (total não informado); visto no CupomDescontoo em 28/12, não conferido no Mercado Livre",
-      "tipo": "oferta",
-      "link": "https://www.cupomdescontoo.com/2026/12/ps5-slim-disk-1tb-r-4749-no-pix-ou-15x.html"
     },
     {
       "data": "2026-12-29",
@@ -445,12 +445,32 @@
     {
       "data": "2026-12-29",
       "modelo": "disco",
+      "loja": "Amazon",
+      "pix": 5099,
+      "parcelado": 5099,
+      "obs": "Preço visto no SetupBarato às 20h45, não conferido na Amazon",
+      "tipo": "oferta",
+      "link": "https://setupbarato.com.br/modelo/consoles/ps5slim--cmqgm9oj0047flh11fa5mwr39"
+    },
+    {
+      "data": "2026-12-29",
+      "modelo": "disco",
       "loja": "KaBuM!",
       "pix": 5099,
       "parcelado": 5099,
       "obs": "Kit Astro Bot + GT7, vendido por KaBuM!; sem desconto no Pix. Kits de R$ 4.799 esgotaram",
       "tipo": "oferta",
       "link": "https://www.kabum.com.br/produto/934759/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-controle-sem-fio-dualsense-2-jogos"
+    },
+    {
+      "data": "2026-12-29",
+      "modelo": "disco",
+      "loja": "Magalu",
+      "pix": 5099,
+      "parcelado": 5099,
+      "obs": "Preço visto no SetupBarato às 15h12, não conferido no Magalu",
+      "tipo": "oferta",
+      "link": "https://setupbarato.com.br/modelo/consoles/ps5slim--cmqgm9oj0047flh11fa5mwr39"
     },
     {
       "data": "2026-12-29",
